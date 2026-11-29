@@ -5,11 +5,16 @@
   --teal: #0F766E; --teal-soft: #e3f1ef; --coral: #F26B5B; --gold: #F4B63F;
   --bg: #FFF9F2; --raise: #ffffff; --line: #efe4d6; --ink: #15201e; --soft: #55625f; --faint: #8a9491;
   --radius: 18px; --page: 1040px;
+  --ink-soft: var(--soft); --ink-faint: var(--faint);  /* names the shared header (bh.css) reads */
 }
-@media (prefers-color-scheme: dark) {
-  :root { --bg: #0e1413; --raise: #18211f; --line: #25302d; --ink: #eef3f2; --soft: #a6b3b0; --faint: #72807c;
+/* dark: picked with the header button, or from the system when nothing is picked */
+:root[data-theme="dark"] { --bg: #0e1413; --raise: #18211f; --line: #25302d; --ink: #eef3f2; --soft: #a6b3b0; --faint: #72807c;
           --teal: #4fd1bd; --teal-soft: #173430; }
-  .btn { color: #0b1a18 }
+:root[data-theme="dark"] .btn { color: #0b1a18 }
+@media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --bg: #0e1413; --raise: #18211f; --line: #25302d; --ink: #eef3f2; --soft: #a6b3b0; --faint: #72807c;
+          --teal: #4fd1bd; --teal-soft: #173430; }
+    :root:not([data-theme="light"]) .btn { color: #0b1a18 }
 }
 * { box-sizing: border-box }
 html { -webkit-text-size-adjust: 100% }
