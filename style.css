@@ -96,6 +96,8 @@ header nav a.hub { padding-left: 18px; border-left: 1px solid rgba(127,127,127,.
 .plan .btn { text-align: center; align-self: end; }
 .plan .btn.ghost { background: transparent; color: var(--teal); box-shadow: inset 0 0 0 1.5px var(--teal); }
 .plan .btn.ghost:hover { background: var(--teal-soft); }
+.plan .stores { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; align-self: end; }
+.plan .stores .btn { padding: 13px 10px; }
 .plan.best {
   background: linear-gradient(var(--raise), var(--raise)) padding-box,
               linear-gradient(135deg, var(--teal), var(--gold) 55%, var(--coral)) border-box;
