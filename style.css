@@ -52,6 +52,7 @@ h2 { font-size: 28px; margin: 0 0 18px; letter-spacing: -.01em }
 .doc { max-width: 760px; padding-top: 36px; padding-bottom: 60px }
 .doc h1 { font-size: 36px }
 .doc h2 { font-size: 21px; margin-top: 32px }
+.doc h3 { font-size: 17px; margin: 22px 0 6px }
 .updated { color: var(--faint); font-size: 14px }
 footer { border-top: 1px solid var(--line); padding: 28px 0 40px; color: var(--faint); font-size: 14px }
 footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap }
